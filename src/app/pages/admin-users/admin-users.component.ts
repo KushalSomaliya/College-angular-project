@@ -18,7 +18,7 @@ import { AuthService } from '../../services/auth.service';
       font-family: 'Syne', sans-serif; font-size: 1.75rem;
       font-weight: 800; color: #111; letter-spacing: -0.03em; margin: 0 0 0.25rem;
     }
-    .page-header p { font-size: 0.9rem; color: #aaa; font-weight: 300; margin: 0; }
+    .page-header p { font-size: 0.9rem; color: #555555; font-weight: 300; margin: 0; }
 
     /* ── FILTERS ── */
     .filters {
@@ -57,7 +57,7 @@ import { AuthService } from '../../services/auth.service';
     thead tr { background: #fafaf9; border-bottom: 1px solid #f3f1ed; }
     th {
       padding: 0.85rem 1.25rem; text-align: left;
-      font-size: 0.7rem; font-weight: 600; color: #bbb;
+      font-size: 0.7rem; font-weight: 600; color: #c06f22;
       text-transform: uppercase; letter-spacing: 0.08em;
       white-space: nowrap;
     }
@@ -144,7 +144,7 @@ import { AuthService } from '../../services/auth.service';
     <!-- Header -->
     <div class="page-header">
       <h1>Users</h1>
-      <p>Manage all registered students and employers</p>
+      <p>Manage all registered Employees</p>
     </div>
 
     <!-- Filters -->
@@ -156,7 +156,7 @@ import { AuthService } from '../../services/auth.service';
       <div class="filter-field" style="flex:0;min-width:160px">
         <select [(ngModel)]="userTypeFilter" (ngModelChange)="loadUsers()">
           <option value="all">All Types</option>
-          <option value="employee">Students</option>
+          <option value="employee">Employees</option>
           <option value="employer">Employers</option>
         </select>
       </div>
@@ -196,7 +196,7 @@ import { AuthService } from '../../services/auth.service';
                   <!-- Type -->
                   <td>
                     <span class="badge" [class]="user.userType === 'employee' ? 'badge-employee' : 'badge-employer'">
-                      {{ user.userType === 'employee' ? 'Student' : 'Employer' }}
+                      {{ user.userType === 'employee' ? 'Employee' : 'Employer' }}
                     </span>
                   </td>
 

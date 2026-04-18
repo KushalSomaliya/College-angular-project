@@ -39,7 +39,7 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
       border-radius: 16px; padding: 1.1rem 1.25rem;
     }
     .stat-label {
-      font-size: 0.72rem; font-weight: 600; color: #bbb;
+      font-size: 0.72rem; font-weight: 600; color: #575757;
       text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 0.4rem;
     }
     .stat-val {
@@ -88,7 +88,7 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
       font-family: 'Syne', sans-serif; font-size: 1rem;
       font-weight: 700; color: #111; margin: 0 0 0.2rem;
     }
-    .app-company { font-size: 0.8rem; color: #bbb; font-weight: 300; margin: 0 0 0.15rem; }
+    .app-company { font-size: 0.8rem; color: #595959; font-weight: 300; margin: 0 0 0.15rem; }
     .app-date    { font-size: 0.78rem; color: #ccc; font-weight: 300; }
 
     .app-right { text-align: right; flex-shrink: 0; }
@@ -114,7 +114,7 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
     }
     .meta-item { }
     .meta-key {
-      font-size: 0.7rem; font-weight: 600; color: #ccc;
+      font-size: 0.7rem; font-weight: 600; color: #797979;
       text-transform: uppercase; letter-spacing: 0.06em;
     }
     .meta-val {
@@ -131,7 +131,7 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
     .app-detail { margin-bottom: 0.85rem; }
     .app-detail:last-child { margin-bottom: 0; }
     .detail-label {
-      font-size: 0.72rem; font-weight: 600; color: #bbb;
+      font-size: 0.72rem; font-weight: 600; color: #d87d4d;
       text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 0.3rem;
     }
     .detail-text { font-size: 0.85rem; color: #555; line-height: 1.6; font-weight: 300; }
@@ -237,7 +237,7 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
                     <div class="meta-val">{{ job.category }}</div>
                   </div>
                   <div class="meta-item">
-                    <div class="meta-key">Budget</div>
+                    <div class="meta-key">Pay</div>
                     <div class="meta-val bold">₹{{ job.budget }}</div>
                   </div>
                   <div class="meta-item">
@@ -266,12 +266,12 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
 
                 @if (application.status === 'accepted') {
                   <div class="status-msg accepted">
-                    🎉 Congratulations! Your application has been accepted. The employer will contact you with next steps.
+                    🎉 Congratulations! Your application has been accepted. The employer will contact you via email with next steps.
                   </div>
                 }
                 @if (application.status === 'rejected') {
                   <div class="status-msg rejected">
-                    Your application was not selected this time. Keep applying — the right opportunity is out there!
+                    Your application was not selected this time. Keep applying, the right opportunity is out there!
                   </div>
                 }
 

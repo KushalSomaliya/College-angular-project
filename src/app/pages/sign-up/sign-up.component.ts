@@ -14,7 +14,7 @@ import { ApiService } from '../../services/api.service';
 
     .page {
       min-height: 100vh;
-      background: #f7f5f0;
+      background: #ffffff;
       display: flex;
       flex-direction: column;
       position: relative;
@@ -54,7 +54,7 @@ import { ApiService } from '../../services/api.service';
     .chip:nth-child(8)  { top: 70%; left: 27%;  animation-duration: 12s;  animation-delay: 1.5s; }
     .chip:nth-child(3), .chip:nth-child(6) {
       color: #e85d2f;
-      border-color: #fdd5c7;
+      border-color: #ffffff;
       background: #fff7f4;
     }
     @keyframes chipFloat {
@@ -74,7 +74,7 @@ import { ApiService } from '../../services/api.service';
       align-items: center;
       padding: 1.5rem 3rem;
       border-bottom: 1px solid rgba(0,0,0,0.07);
-      background: rgba(247,245,240,0.85);
+      background: rgb(247, 245, 240);
       backdrop-filter: blur(12px);
     }
     .logo {
@@ -95,23 +95,24 @@ import { ApiService } from '../../services/api.service';
 
     /* ── FORM WRAPPER ── */
     .form-wrap {
+      background: rgb(255, 255, 255);
       position: relative;
       z-index: 1;
       flex: 1;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 3rem 1.5rem;
+      padding: 3rem 0.5rem;
     }
 
     .card {
-      background: rgba(255,255,255,0.85);
+      background: rgba(247, 205, 180, 0.46);
       backdrop-filter: blur(10px);
-      border: 1px solid #ede9e3;
+      border: 1px solid #ffffff;
       border-radius: 24px;
       padding: 2.5rem;
       width: 100%;
-      max-width: 460px;
+      max-width: 960px;
       box-shadow: 0 8px 40px rgba(0,0,0,0.06);
       animation: fadeUp 0.5s ease both;
     }
@@ -122,14 +123,15 @@ import { ApiService } from '../../services/api.service';
     }
     .card-tag {
       display: inline-block;
-      background: #fff7f4;
-      border: 1px solid #fdd5c7;
+      background: #ffffff;
+      border: 1px solid #ffffff;
       color: #e85d2f;
       font-size: 0.75rem;
       font-weight: 600;
       padding: 0.25rem 0.75rem;
       border-radius: 100px;
       margin-bottom: 1rem;
+      max-width: 920px;
       letter-spacing: 0.04em;
       text-transform: uppercase;
     }

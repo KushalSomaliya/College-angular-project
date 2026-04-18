@@ -271,7 +271,7 @@ import { RouterLink } from '@angular/router';
 
       <!-- HERO -->
       <section class="hero">
-        <div class="tag">College Freelance Platform</div>
+        <div class="tag">A Freelance Platform For Everyone</div>
         <h1>Find work that fits<br>your <em>skills.</em></h1>
         <p class="desc">
           Connect employees with freelance opportunities. Find jobs, browse jobs, apply, and build your portfolio, all in one place.
@@ -302,7 +302,7 @@ import { RouterLink } from '@angular/router';
       </div>
 
       <hr class="divider" />
-      <footer>© 2026 Skill Orbit · Built for college students</footer>
+      <footer>© 2026 Skill Orbit · Built for Everyone</footer>
 
     </div>
   `,

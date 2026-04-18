@@ -50,7 +50,7 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
       font-family: 'Syne', sans-serif; font-size: 1.6rem;
       font-weight: 800; color: #111; letter-spacing: -0.03em; margin: 0 0 0.25rem;
     }
-    .page-header .posted { font-size: 0.82rem; color: #bbb; font-weight: 300; }
+    .page-header .posted { font-size: 0.82rem; color: #111111; font-weight: 300; }
 
     .badge-closed {
       font-size: 0.78rem; font-weight: 600;
@@ -59,14 +59,14 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
       white-space: nowrap;
     }
     .btn-close-job {
-      background: transparent; color: #e85d2f;
+      background: #b3171557; color: #e85d2f;
       border: 1.5px solid #fdd5c7; border-radius: 100px;
       padding: 0.55rem 1.1rem; font-size: 0.82rem; font-weight: 500;
       cursor: pointer; font-family: 'DM Sans', sans-serif;
       transition: background 0.2s, border-color 0.2s;
       white-space: nowrap;
     }
-    .btn-close-job:hover { background: #fff7f4; border-color: #e85d2f; }
+    .btn-close-job:hover { background: #edaf98; border-color: #e85d2f; }
     .btn-close-job:disabled { opacity: 0.5; cursor: not-allowed; }
 
     /* ── CARD ── */
@@ -90,7 +90,7 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
       padding-top: 1.1rem; border-top: 1px solid #f3f1ed;
     }
     .meta-key {
-      font-size: 0.7rem; font-weight: 600; color: #ccc;
+      font-size: 0.7rem; font-weight: 600; color: #e26804;
       text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 0.2rem;
     }
     .meta-val {
@@ -145,7 +145,7 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
       font-family: 'Syne', sans-serif; font-size: 1rem;
       font-weight: 700; color: #111; margin: 0 0 0.2rem;
     }
-    .app-meta { font-size: 0.78rem; color: #bbb; font-weight: 300; }
+    .app-meta { font-size: 0.78rem; color: #5f5f5f; font-weight: 300; }
 
     .app-right { text-align: right; flex-shrink: 0; }
     .app-rate {
@@ -166,7 +166,7 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
     /* app detail */
     .app-detail { margin-bottom: 0.85rem; }
     .detail-label {
-      font-size: 0.72rem; font-weight: 600; color: #bbb;
+      font-size: 0.72rem; font-weight: 600; color: #575757;
       text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 0.3rem;
     }
     .detail-text { font-size: 0.85rem; color: #555; line-height: 1.6; font-weight: 300; }
@@ -306,7 +306,7 @@ type TabType = 'all' | 'pending' | 'accepted' | 'rejected';
             <div class="meta-val light">{{ job.category }}</div>
           </div>
           <div>
-            <div class="meta-key">Budget</div>
+            <div class="meta-key">Pay</div>
             <div class="meta-val">₹{{ job.budget }}</div>
           </div>
           <div>

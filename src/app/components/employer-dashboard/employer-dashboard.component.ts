@@ -59,7 +59,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
     }
     .stat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.07); }
     .stat-label {
-      font-size: 0.75rem; font-weight: 600; color: #aaa;
+      font-size: 0.75rem; font-weight: 600; color: #494949;
       text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 0.5rem;
     }
     .stat-value {
@@ -110,7 +110,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
       display: flex; justify-content: space-between; align-items: center;
     }
     .job-stats { display: flex; gap: 1.5rem; }
-    .job-stat { font-size: 0.82rem; color: #bbb; font-weight: 300; }
+    .job-stat { font-size: 0.82rem; color: #585858; font-weight: 300; }
     .job-stat b { color: #111; font-weight: 600; }
     .link-view {
       font-size: 0.82rem; color: #e85d2f;
@@ -133,7 +133,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
     thead tr { border-bottom: 1px solid #f3f1ed; }
     th {
       padding: 0.85rem 1.25rem; text-align: left;
-      font-size: 0.72rem; font-weight: 600; color: #bbb;
+      font-size: 0.72rem; font-weight: 600; color: #de9000;
       text-transform: uppercase; letter-spacing: 0.07em;
     }
     tbody tr { border-bottom: 1px solid #f3f1ed; transition: background 0.15s; }
@@ -176,7 +176,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
         <div class="welcome-row">
           <div class="welcome">
             <h1>Hey, <span>{{ user.name }}</span> 👋</h1>
-            <p>Manage your jobs and find talented students</p>
+            <p>Manage your jobs and find talented employees</p>
           </div>
           <a routerLink="/post-job" class="btn-post">+ Post New Job</a>
         </div>
@@ -194,7 +194,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
             <div class="stat-sub">Across all jobs</div>
           </div>
           <div class="stat-card">
-            <div class="stat-label">Students Hired</div>
+            <div class="stat-label">Employees Hired</div>
             <div class="stat-value">{{ user.totalHired || 0 }}</div>
             <div class="stat-sub">All time</div>
           </div>
@@ -222,7 +222,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
                 <div class="job-row-foot">
                   <div class="job-stats">
                     <span class="job-stat"><b>{{ job.applicationsCount }}</b> applications</span>
-                    <span class="job-stat">Budget: <b>₹{{ job.budget }}</b></span>
+                    <span class="job-stat">Pay: <b>₹{{ job.budget }}</b></span>
                   </div>
                   <a [routerLink]="['/jobs', job._id]" class="link-view">View Details →</a>
                 </div>
@@ -243,9 +243,9 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
             <table>
               <thead>
                 <tr>
-                  <th>Student</th>
+                  <th>Employee</th>
                   <th>Job</th>
-                  <th>Proposed Rate</th>
+                  <th>Pay</th>
                   <th>Applied</th>
                   <th>Action</th>
                 </tr>

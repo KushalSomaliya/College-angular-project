@@ -14,7 +14,7 @@ import { AuthService } from '../../services/auth.service';
 
     .page {
       min-height: 90vh;
-      background: #f7f5f0;
+      background: #ffffff;
       display: flex;
       flex-direction: column;
       position: relative;
@@ -83,12 +83,12 @@ import { AuthService } from '../../services/auth.service';
     }
 
     .card {
-      background: rgba(255,255,255,0.85);
+      background: rgba(247, 205, 180, 0.51);
       backdrop-filter: blur(10px);
       border: 1px solid #ede9e3;
       border-radius: 24px;
       padding: 2.5rem;
-      width: 100%; max-width: 420px;
+      width: 100%; max-width: 920px;
       box-shadow: 0 8px 40px rgba(0,0,0,0.06);
       animation: fadeUp 0.5s ease both;
     }
@@ -263,7 +263,7 @@ import { AuthService } from '../../services/auth.service';
           </div>
 
           <!-- DEMO CREDENTIALS -->
-          <div class="demo">
+          <!-- <div class="demo">
             <div class="demo-title">Demo Accounts — click to fill</div>
             <div class="demo-row" (click)="fillDemo('employee@test.com')">
               <span class="demo-label">Employee</span>
@@ -277,7 +277,7 @@ import { AuthService } from '../../services/auth.service';
               <span class="demo-label">Admin</span>
               <span class="demo-email">admin&#64;skillorbit.com / admin&#64;123</span>
             </div>
-          </div>
+          </div> -->
 
         </div>
       </div>

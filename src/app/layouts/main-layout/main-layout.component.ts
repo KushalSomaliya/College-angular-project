@@ -16,7 +16,7 @@ import { AuthService } from '../../services/auth.service';
     /* ── NAV ── */
     nav {
       position: sticky; top: 0; z-index: 50;
-      background: rgba(247,245,240,0.9);
+      background: rgba(247, 205, 180, 0.46);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid rgba(0,0,0,0.07);
     }
@@ -109,11 +109,12 @@ import { AuthService } from '../../services/auth.service';
     .btn-logout:hover { color: #e85d2f; }
 
     /* ── MAIN CONTENT ── */
-    main {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 2.5rem 2rem;
-    }
+   main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+  
+}
 
     @media (max-width: 640px) {
       .nav-inner { padding: 0 1.25rem; }

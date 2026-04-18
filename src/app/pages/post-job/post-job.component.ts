@@ -25,7 +25,7 @@ const EXPERIENCE_LEVELS = [
 
     :host { display: block; font-family: 'DM Sans', sans-serif; }
 
-    .wrap { max-width: 720px; margin: 0 auto; }
+    .wrap { max-width: 820px; margin: 0 auto; }
 
     /* ── HEADER ── */
     .page-header { margin-bottom: 2rem; }
@@ -49,18 +49,18 @@ const EXPERIENCE_LEVELS = [
     /* ── CARD ── */
     .card {
       background: #fff;
-      border: 1px solid #ede9e3;
+      border: 1px solid #ffffff;
       border-radius: 20px;
       padding: 2rem;
     }
 
     /* ── SECTION DIVIDER ── */
     .section-label {
-      font-size: 0.72rem; font-weight: 600; color: #bbb;
+      font-size: 0.72rem; font-weight: 600; color: #ff8019;
       text-transform: uppercase; letter-spacing: 0.1em;
       margin: 1.75rem 0 1rem;
       padding-bottom: 0.5rem;
-      border-bottom: 1px solid #f3f1ed;
+      border-bottom: 1px solid #7b7b7b;
     }
     .section-label:first-child { margin-top: 0; }
 
@@ -217,18 +217,18 @@ const EXPERIENCE_LEVELS = [
           </div>
 
           <!-- BUDGET & DURATION -->
-          <div class="section-label">Budget & Timeline</div>
+          <div class="section-label">Pay & Timeline</div>
 
           <div class="grid-2">
             <div class="field">
-              <label for="budget">Budget (Fixed Price) <span class="required">*</span></label>
+              <label for="budget">Pay (Fixed Price) <span class="required">*</span></label>
               <div class="input-prefix">
                 <span>₹</span>
                 <input [(ngModel)]="formData.budget" name="budget" type="number" id="budget"
                   placeholder="0" />
               </div>
               @if (submitted && formData.budget < 5) {
-                <p class="error">Budget must be at least ₹5</p>
+                <p class="error">Pay must be at least ₹5</p>
               }
             </div>
 

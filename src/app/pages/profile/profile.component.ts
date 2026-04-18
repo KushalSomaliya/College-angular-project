@@ -98,7 +98,7 @@ import { ApiService } from '../../services/api.service';
       border: none; border-top: 1px solid #f3f1ed; margin: 0 0 1.5rem;
     }
     .section-label {
-      font-size: 0.72rem; font-weight: 600; color: #bbb;
+      font-size: 0.72rem; font-weight: 600; color: #f08725;
       text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1.25rem;
     }
 
@@ -162,8 +162,8 @@ import { ApiService } from '../../services/api.service';
     /* ── SKILLS ── */
     .skills-wrap { display: flex; flex-wrap: wrap; gap: 0.5rem; }
     .skill-chip {
-      background: #fff7f4; border: 1px solid #fdd5c7;
-      color: #e85d2f; font-size: 0.78rem; font-weight: 600;
+      background: #82f0661f; border: 1px solid #6ba618c2;
+      color: #67e414; font-size: 0.78rem; font-weight: 600;
       padding: 0.3rem 0.8rem; border-radius: 100px;
     }
     .no-skills { font-size: 0.88rem; color: #bbb; font-weight: 300; }
@@ -211,7 +211,7 @@ import { ApiService } from '../../services/api.service';
                 }
                 <div class="profile-email">{{ user()!.email }}</div>
                 <span class="role-badge" [class]="user()!.userType === 'employee' ? 'role-employee' : 'role-employer'">
-                  {{ user()!.userType === 'employee' ? 'Student' : 'Employer' }}
+                  {{ user()!.userType === 'employee' ? 'Employee' : 'Employer' }}
                 </span>
               </div>
             </div>
@@ -326,7 +326,7 @@ import { ApiService } from '../../services/api.service';
           </div>
           <div class="info-row">
             <span class="info-key">Account Type</span>
-            <span class="info-val">{{ user()!.userType === 'employee' ? 'Student' : 'Employer' }}</span>
+            <span class="info-val">{{ user()!.userType === 'employee' ? 'Employee' : 'Employer' }}</span>
           </div>
           <div class="info-row">
             <span class="info-key">Member Since</span>

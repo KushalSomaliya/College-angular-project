@@ -68,7 +68,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
     }
     .meta-item { }
     .meta-key {
-      font-size: 0.7rem; font-weight: 600; color: #ccc;
+      font-size: 0.7rem; font-weight: 600; color: #5c5c5c;
       text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 0.2rem;
     }
     .meta-val {
@@ -216,7 +216,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
           <div class="job-desc">{{ job.description }}</div>
           <div class="job-meta">
             <div class="meta-item">
-              <div class="meta-key">Budget</div>
+              <div class="meta-key">Pay</div>
               <div class="meta-val">₹{{ job.budget }}</div>
             </div>
             <div class="meta-item">
@@ -272,16 +272,16 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
 
             <!-- Proposed Rate -->
             <div class="field">
-              <label for="proposedRate">Your Proposed Rate</label>
+              <label for="proposedRate">Your Pay</label>
               <div class="input-prefix">
                 <span>₹</span>
                 <input [(ngModel)]="proposedRate" name="proposedRate" id="proposedRate"
                   type="number" min="5" [placeholder]="job.budget" />
               </div>
               @if (submitted && proposedRate < 5) {
-                <p class="error">Proposed rate must be at least ₹5</p>
+                <p class="error">Pay must be at least ₹5</p>
               }
-              <div class="budget-hint">Employer's budget for this job: ₹{{ job.budget }}</div>
+              <div class="budget-hint">Employer's pay for this job: ₹{{ job.budget }}</div>
             </div>
           </div>
 

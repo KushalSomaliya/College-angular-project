@@ -197,7 +197,7 @@ import { AuthService } from '../../services/auth.service';
                   </div>
                   <div class="user-badges">
                     <span class="badge" [class]="user.userType === 'employee' ? 'badge-employee' : 'badge-employer'">
-                      {{ user.userType === 'employee' ? 'Student' : 'Employer' }}
+                      {{ user.userType === 'employee' ? 'Employee' : 'Employer' }}
                     </span>
                     @if (user.userType === 'employer') {
                       <span class="badge" [class]="user.verified ? 'badge-verified' : 'badge-unverified'">

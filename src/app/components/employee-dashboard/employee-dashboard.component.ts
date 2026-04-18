@@ -48,7 +48,7 @@ import { StatsCardComponent } from '../stats-card/stats-card.component';
     .stat-label {
       font-size: 0.75rem;
       font-weight: 600;
-      color: #aaa;
+      color: #757575;
       text-transform: uppercase;
       letter-spacing: 0.07em;
       margin-bottom: 0.5rem;
@@ -182,7 +182,7 @@ import { StatsCardComponent } from '../stats-card/stats-card.component';
       color: #111;
       margin: 0 0 0.2rem;
     }
-    .app-meta { font-size: 0.78rem; color: #bbb; font-weight: 300; }
+    .app-meta { font-size: 0.78rem; color: #727272; font-weight: 300; }
 
     .badge {
       font-size: 0.72rem;

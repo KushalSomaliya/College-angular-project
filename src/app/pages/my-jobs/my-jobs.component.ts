@@ -87,7 +87,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
       padding: 0.25rem 0.7rem; border-radius: 100px; white-space: nowrap;
     }
     .badge-active   { background: #dcfce7; color: #166534; }
-    .badge-closed   { background: #f3f4f6; color: #6b7280; }
+    .badge-closed   { background: #d69191; color: #7c0d0df7; }
     .badge-completed{ background: #dbeafe; color: #1e40af; }
 
     /* meta row */
@@ -95,13 +95,13 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
       display: flex; gap: 2rem; margin-bottom: 1.25rem;
     }
     .meta-item { }
-    .meta-label { font-size: 0.72rem; color: #bbb; font-weight: 300; text-transform: uppercase; letter-spacing: 0.06em; }
+    .meta-label { font-size: 0.72rem; color: #696969; font-weight: 300; text-transform: uppercase; letter-spacing: 0.06em; }
     .meta-value { font-family: 'Syne', sans-serif; font-size: 0.9rem; font-weight: 700; color: #111; }
 
     /* actions */
     .job-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
     .btn-view {
-      background: #111; color: #fff;
+      background: #111; color: #ffffff;
       padding: 0.55rem 1.1rem; border-radius: 100px;
       font-size: 0.82rem; font-weight: 500;
       text-decoration: none; transition: background 0.2s;
@@ -117,8 +117,9 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
     }
     .btn-close:hover { background: #fff7f4; border-color: #e85d2f; }
     .btn-details {
-      font-size: 0.82rem; color: #aaa; text-decoration: none;
+      font-size: .82rem; color: #e29222; text-decoration: none;
       font-weight: 400; align-self: center;
+      border: 1.5px solid #ffffff;
       transition: color 0.2s;
     }
     .btn-details:hover { color: #111; }
@@ -200,7 +201,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
       <!-- Active Jobs -->
       <div class="section-head">
         <h2>Active Jobs</h2>
-        <span class="count-badge">{{ activeJobs.length }}</span>
+        <span class="count-badge" style="color: black; font-size: 20px;">{{ activeJobs.length }}</span>
       </div>
 
       @if (activeJobs.length > 0) {
@@ -218,7 +219,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
                   <div class="meta-value">{{ job.applicationsCount }}</div>
                 </div>
                 <div class="meta-item">
-                  <div class="meta-label">Budget</div>
+                  <div class="meta-label">Pay</div>
                   <div class="meta-value">₹{{ job.budget }}</div>
                 </div>
                 <div class="meta-item">
@@ -261,7 +262,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
                   <div class="meta-value">{{ job.applicationsCount }}</div>
                 </div>
                 <div class="meta-item">
-                  <div class="meta-label">Budget</div>
+                  <div class="meta-label">Pay</div>
                   <div class="meta-value">₹{{ job.budget }}</div>
                 </div>
                 <div class="meta-item">

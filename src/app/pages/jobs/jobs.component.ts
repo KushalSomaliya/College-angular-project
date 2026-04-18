@@ -39,7 +39,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
     .filter-field { flex: 1; min-width: 200px; }
     label {
       display: block; font-size: 0.75rem; font-weight: 600;
-      color: #bbb; text-transform: uppercase; letter-spacing: 0.07em;
+      color: #5c5c5c; text-transform: uppercase; letter-spacing: 0.07em;
       margin-bottom: 0.4rem;
     }
     input, select {
@@ -58,7 +58,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
 
     /* ── RESULTS SUMMARY ── */
     .results-summary {
-      font-size: 0.82rem; color: #bbb; font-weight: 300;
+      font-size: 0.82rem; color: #575757; font-weight: 300;
       margin-bottom: 1.25rem;
     }
     .results-summary b { color: #111; font-weight: 600; }
@@ -75,6 +75,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
       background: #fff; border: 1px solid #ede9e3;
       border-radius: 16px; padding: 1.5rem;
       display: flex; flex-direction: column;
+      min-width: 0;
       transition: transform 0.2s, box-shadow 0.2s;
     }
     .job-card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.07); }
@@ -92,7 +93,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
     }
     .category-chip {
       font-size: 0.68rem; font-weight: 600;
-      background: #f3f1ed; color: #888;
+      background: #f3f1ed; color: #d68800;
       padding: 0.2rem 0.6rem; border-radius: 100px;
       white-space: nowrap; flex-shrink: 0;
       text-transform: uppercase; letter-spacing: 0.04em;
@@ -100,9 +101,10 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
     .job-company { font-size: 0.78rem; color: #bbb; font-weight: 300; }
 
     .job-desc {
-      font-size: 0.82rem; color: #aaa; line-height: 1.55;
+      font-size: 0.82rem; color: #636363; line-height: 1.55;
       font-weight: 300; flex: 1; margin-bottom: 1.1rem;
       display: -webkit-box; -webkit-line-clamp: 3;
+       word-break: break-word;
       -webkit-box-orient: vertical; overflow: hidden;
     }
 
@@ -112,7 +114,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
       display: flex; justify-content: space-between;
       font-size: 0.8rem;
     }
-    .meta-key { color: #bbb; font-weight: 300; }
+    .meta-key { color: #676767; font-weight: 300; }
     .meta-val { font-family: 'Syne', sans-serif; font-weight: 700; color: #111; font-size: 0.82rem; }
     .meta-val.light { font-family: 'DM Sans', sans-serif; font-weight: 400; color: #555; }
 
@@ -122,7 +124,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
     }
     .footer-meta {
       display: flex; justify-content: space-between;
-      font-size: 0.75rem; color: #bbb; font-weight: 300;
+      font-size: 0.75rem; color: #696969; font-weight: 300;
       margin-bottom: 0.75rem;
     }
 
@@ -221,7 +223,7 @@ import { FormatDatePipe } from '../../pipes/format-date.pipe';
 
               <div class="job-meta">
                 <div class="meta-row">
-                  <span class="meta-key">Budget</span>
+                  <span class="meta-key">Pay</span>
                   <span class="meta-val">₹{{ job.budget }}</span>
                 </div>
                 <div class="meta-row">

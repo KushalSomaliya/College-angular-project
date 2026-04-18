@@ -18,7 +18,7 @@ import { AuthService } from '../../services/auth.service';
       font-family: 'Syne', sans-serif; font-size: 1.75rem;
       font-weight: 800; color: #111; letter-spacing: -0.03em; margin: 0 0 0.25rem;
     }
-    .page-header p { font-size: 0.9rem; color: #aaa; font-weight: 300; margin: 0; }
+    .page-header p { font-size: 0.9rem; color: #363636; font-weight: 300; margin: 0; }
 
     /* ── FILTERS ── */
     .filters {
@@ -55,8 +55,8 @@ import { AuthService } from '../../services/auth.service';
     thead tr { background: #fafaf9; border-bottom: 1px solid #f3f1ed; }
     th {
       padding: 0.85rem 1.25rem; text-align: left;
-      font-size: 0.7rem; font-weight: 600; color: #bbb;
-      text-transform: uppercase; letter-spacing: 0.08em; white-space: nowrap;
+      font-size: 0.7rem; font-weight: 600; color: #c06f22;
+      text-transform: uppercase; letter-spacing: 0.08em; white-space: nowrap;   
     }
     tbody tr { border-bottom: 1px solid #f7f5f0; transition: background 0.15s; }
     tbody tr:last-child { border-bottom: none; }
@@ -214,7 +214,7 @@ import { AuthService } from '../../services/auth.service';
               <tr>
                 <th>Job</th>
                 <th>Employer</th>
-                <th>Budget</th>
+                <th>Pay</th>
                 <th>Apps</th>
                 <th>Status</th>
                 <th>Posted</th>
@@ -229,8 +229,8 @@ import { AuthService } from '../../services/auth.service';
                     <div class="job-sub">{{ job.category }}{{ job.experience ? ' · ' + job.experience : '' }}</div>
                   </td>
                   <td>
-                    <div class="emp-name">{{ job.employer?.name || '—' }}</div>
-                    <div class="emp-co">{{ job.employer?.company || '—' }}</div>
+                    <div class="emp-name">{{ job.employerName || job.employer?.name || '—' }}</div>
+<div class="emp-co">{{ job.company || job.employer?.company || '—' }}</div>
                   </td>
                   <td><span class="td-budget">{{ formatBudget(job.budget) }}</span></td>
                   <td><span class="td-apps">{{ job.applicationsCount || 0 }}</span></td>
